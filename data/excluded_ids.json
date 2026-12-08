@@ -1,0 +1,47 @@
+{
+  "policy": "Excluded only after manual review: verified wrong gold label or broken question text. Do not exclude queries just because models fail.",
+  "reviewed": "2026-11-27",
+  "excluded": {
+    "q00011": {
+      "source": "gsm8k",
+      "split": "train",
+      "reason": "gold 2280 is wrong: 750+430+700+300 = 2180"
+    },
+    "q00190": {
+      "source": "gsm8k",
+      "split": "train",
+      "reason": "gold 11 is wrong: 12+24+24+8 = 68 quarters = $17"
+    },
+    "q00247": {
+      "source": "mmlu",
+      "split": "train",
+      "reason": "gold 'from humans' is wrong: Nipah virus originated in fruit bats (B)"
+    },
+    "q00654": {
+      "source": "mmlu",
+      "split": "train",
+      "reason": "gold 'ozone layer' is abiotic; the only biotic option is D (food resource)"
+    },
+    "q00775": {
+      "source": "gsm8k",
+      "split": "train",
+      "reason": "wording says 'six groups' (needs 6 more) but gold 3 assumes 'groups of six': broken question"
+    },
+    "q00419": {
+      "source": "mmlu",
+      "split": "train",
+      "reason": "options are shifted: option A is the end of the question stem, so the letters no longer match the gold"
+    }
+  },
+  "kept_ambiguous": {
+    "q00006": "symbols garbled ('5' for '=', '1' for '+') but gold B still readable",
+    "q00684": "vaccines vs hygiene: debatable, gold defensible",
+    "q00996": "gold 'action potential occurs' is odd; unverified",
+    "q00289": "Pence/SCNT: could not verify",
+    "q00517": "renewable vs inexhaustible: ARC convention",
+    "q00349": "late checkouts ambiguous; gold 98 defensible",
+    "q00539": "parallax = apparent location shift; gold OK",
+    "q00935": "property law; gold defensible, unverified"
+  },
+  "status": "confirmed by Mayank on 2026-11-27"
+}

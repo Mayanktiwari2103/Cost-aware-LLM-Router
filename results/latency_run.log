@@ -1,0 +1,258 @@
+latency unit = 0.985 s (avg large time on reference train rows, capped at 5 s)
+
+=== lambda=0.1  mu=0  ({'features': 'k8', 'alpha': 2.0, 'reg': 1.0, 'epochs': 3}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.482          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium    0.741          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large     0.747          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.666          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.866          90.5%    33%   0.52   1.00    49%   59/35/6
+  id_test  ROUTER           0.758±0.003    84.8%    77%   0.94   1.28    89%   0/51/49
+  id_test  router beats the rule in 20/20 seeds
+  ood      always-small     0.519          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium    0.776          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large     0.804          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.701          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.911          95.0%    33%   0.52   1.02    49%   58/36/7
+  ood      ROUTER           0.820±0.001    90.8%    73%   0.97   1.30    90%   0/52/48
+  ood      router beats the rule in 20/20 seeds
+
+=== lambda=0.1  mu=0.1  ({'features': 'k8', 'alpha': 2.0, 'reg': 1.0, 'epochs': 3}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.454          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium    0.649          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large     0.643          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.614          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.815          90.5%    34%   0.50   0.95    48%   58/32/10
+  id_test  ROUTER           0.669±0.008    84.1%    72%   0.90   1.25    85%   5/51/44
+  id_test  router beats the rule in 20/20 seeds
+  ood      always-small     0.497          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium    0.685          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large     0.701          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.656          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.862          95.0%    33%   0.52   1.00    48%   58/34/8
+  ood      ROUTER           0.721±0.011    88.4%    65%   0.90   1.26    83%   9/50/41
+  ood      router beats the rule in 20/20 seeds
+
+=== lambda=0.1  mu=0.25  ({'features': 'k8', 'alpha': 2.0, 'reg': 1.0, 'epochs': 3}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.413          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium    0.510          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large     0.486          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.536          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.740          89.5%    33%   0.46   0.92    44%   59/30/11
+  id_test  ROUTER           0.555±0.009    82.5%    61%   0.81   1.17    77%   14/54/32
+  id_test  router beats the rule in 19/20 seeds
+  ood      always-small     0.464          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium    0.548          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large     0.548          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.587          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.791          94.0%    30%   0.44   0.98    41%   59/32/9
+  ood      ROUTER           0.600±0.005    83.9%    51%   0.77   1.18    71%   26/51/23
+  ood      router beats the rule in 19/20 seeds
+
+=== lambda=0.1  mu=0.5  ({'features': 'k8', 'alpha': 2.0, 'reg': 1.0, 'epochs': 3}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.344          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium    0.279          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large     0.226          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.405          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.625          88.6%    30%   0.44   0.89    42%   60/29/11
+  id_test  ROUTER           0.400±0.010    67.6%    31%   0.47   0.94    45%   62/37/1
+  id_test  router beats the rule in 12/20 seeds
+  ood      always-small     0.409          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium    0.320          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large     0.292          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.474          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.682          93.4%    29%   0.43   0.96    40%   59/31/10
+  ood      ROUTER           0.471±0.011    72.3%    30%   0.43   0.99    40%   68/31/1
+  ood      router beats the rule in 12/20 seeds
+
+=== lambda=0.1  mu=1  ({'features': 'k8', 'alpha': 2.0, 'reg': 1.0, 'epochs': 3}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.206          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium   -0.182          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large    -0.295          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.144          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.409          85.4%    26%   0.41   0.83    39%   63/26/11
+  id_test  ROUTER           0.210±0.004    52.5%    12%   0.30   0.55    28%   96/4/0
+  id_test  router beats the rule in 20/20 seeds
+  ood      always-small     0.299          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium   -0.136          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large    -0.221          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.247          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.477          88.4%    23%   0.37   0.86    35%   64/28/8
+  ood      ROUTER           0.284±0.019    59.9%    16%   0.29   0.62    27%   89/11/0
+  ood      router beats the rule in 20/20 seeds
+
+=== lambda=0.5  mu=0  ({'features': 'k6', 'alpha': 2.0, 'reg': 1.0, 'epochs': 1}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.441          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium    0.415          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large     0.281          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.501          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.723          88.3%    27%   0.48   0.96    45%   61/34/5
+  id_test  ROUTER           0.501±0.007    73.9%    41%   0.62   1.05    59%   39/60/1
+  id_test  router beats the rule in 11/20 seeds
+  ood      always-small     0.485          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium    0.456          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large     0.323          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.545          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.768          92.8%    27%   0.48   0.96    45%   60/35/5
+  ood      ROUTER           0.565±0.007    79.7%    39%   0.60   1.08    56%   42/58/0
+  ood      router beats the rule in 18/20 seeds
+
+=== lambda=0.5  mu=0.1  ({'features': 'k6', 'alpha': 2.0, 'reg': 1.0, 'epochs': 1}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.413          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium    0.323          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large     0.177          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.448          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.675          87.9%    27%   0.47   0.91    44%   61/32/7
+  id_test  ROUTER           0.446±0.007    69.7%    34%   0.53   0.97    50%   53/46/0
+  id_test  router beats the rule in 15/20 seeds
+  ood      always-small     0.463          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium    0.365          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large     0.220          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.499          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.723          92.0%    25%   0.47   0.94    44%   61/35/4
+  ood      ROUTER           0.506±0.005    77.3%    36%   0.53   1.05    50%   51/49/0
+  ood      router beats the rule in 19/20 seeds
+
+=== lambda=0.5  mu=0.25  ({'features': 'k6', 'alpha': 2.0, 'reg': 1.0, 'epochs': 1}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.372          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium    0.185          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large     0.021          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.370          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.606          86.7%    26%   0.43   0.90    41%   62/31/7
+  id_test  ROUTER           0.376±0.015    63.9%    26%   0.44   0.86    41%   70/30/0
+  id_test  router beats the rule in 16/20 seeds
+  ood      always-small     0.430          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium    0.228          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large     0.067          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.431          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.660          90.6%    24%   0.40   0.91    37%   62/33/4
+  ood      ROUTER           0.430±0.011    72.7%    31%   0.45   0.98    42%   64/36/0
+  ood      router beats the rule in 15/20 seeds
+
+=== lambda=0.5  mu=0.5  ({'features': 'k6', 'alpha': 2.0, 'reg': 1.0, 'epochs': 1}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.303          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium   -0.046          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large    -0.240          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.239          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.501          85.4%    25%   0.41   0.86    39%   63/30/7
+  id_test  ROUTER           0.303±0.000    53.3%    13%   0.30   0.58    29%   95/5/0
+  id_test  router beats the rule in 20/20 seeds
+  ood      always-small     0.375          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium   -0.000          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large    -0.189          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.318          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.562          88.0%    21%   0.38   0.86    35%   65/31/4
+  ood      ROUTER           0.352±0.023    61.8%    18%   0.31   0.68    29%   86/14/0
+  ood      router beats the rule in 20/20 seeds
+
+=== lambda=0.5  mu=1  ({'features': 'k6', 'alpha': 2.0, 'reg': 1.0, 'epochs': 1}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.165          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium   -0.508          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large    -0.761          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule            -0.022          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.298          81.3%    22%   0.38   0.78    36%   67/27/6
+  id_test  ROUTER           0.165±0.000    49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  router beats the rule in 20/20 seeds
+  ood      always-small     0.265          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium   -0.456          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large    -0.702          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.091          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.384          80.0%    16%   0.31   0.69    29%   73/23/4
+  ood      ROUTER           0.265±0.000    52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      router beats the rule in 20/20 seeds
+
+=== lambda=1  mu=0  ({'features': 'k6+hand', 'alpha': 0.5, 'reg': 5.0, 'epochs': 3}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.390          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium    0.009          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large    -0.301          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.294          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.578          84.1%    23%   0.45   0.88    42%   65/31/4
+  id_test  ROUTER           0.385±0.014    52.7%    12%   0.31   0.57    29%   94/6/0
+  id_test  router beats the rule in 20/20 seeds
+  ood      always-small     0.442          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium    0.056          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large    -0.279          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.350          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.632          86.6%    19%   0.43   0.85    40%   66/31/3
+  ood      ROUTER           0.411±0.034    60.2%    16%   0.30   0.63    28%   88/12/0
+  ood      router beats the rule in 20/20 seeds
+
+=== lambda=1  mu=0.1  ({'features': 'k6+hand', 'alpha': 0.5, 'reg': 5.0, 'epochs': 3}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.362          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium   -0.084          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large    -0.406          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.241          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.533          83.5%    22%   0.44   0.87    42%   66/30/4
+  id_test  ROUTER           0.356±0.010    51.8%    11%   0.30   0.55    28%   96/4/0
+  id_test  router beats the rule in 20/20 seeds
+  ood      always-small     0.420          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium   -0.036          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large    -0.381          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.304          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.593          85.8%    19%   0.42   0.84    39%   67/31/2
+  ood      ROUTER           0.386±0.041    58.8%    14%   0.28   0.59    26%   90/10/0
+  ood      router beats the rule in 20/20 seeds
+
+=== lambda=1  mu=0.25  ({'features': 'k6+hand', 'alpha': 0.5, 'reg': 5.0, 'epochs': 3}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.321          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium   -0.222          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large    -0.562          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.163          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.470          81.6%    21%   0.39   0.80    37%   67/28/4
+  id_test  ROUTER           0.315±0.021    51.1%    11%   0.29   0.51    27%   97/3/0
+  id_test  router beats the rule in 20/20 seeds
+  ood      always-small     0.387          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium   -0.172          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large    -0.535          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.236          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.538          83.2%    17%   0.35   0.77    32%   70/29/2
+  ood      ROUTER           0.354±0.051    57.3%    13%   0.27   0.54    25%   93/7/0
+  ood      router beats the rule in 20/20 seeds
+
+=== lambda=1  mu=0.5  ({'features': 'k6+hand', 'alpha': 0.5, 'reg': 5.0, 'epochs': 3}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.252          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium   -0.453          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large    -0.822          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule             0.032          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.372          78.4%    19%   0.37   0.76    35%   70/25/4
+  id_test  ROUTER           0.252±0.001    49.3%     9%   0.27   0.45    26%   100/0/0
+  id_test  router beats the rule in 20/20 seeds
+  ood      always-small     0.332          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium   -0.400          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large    -0.791          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule             0.123          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.453          80.2%    15%   0.33   0.71    30%   73/26/1
+  ood      ROUTER           0.329±0.005    52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      router beats the rule in 20/20 seeds
+
+=== lambda=1  mu=1  ({'features': 'k6+hand', 'alpha': 0.5, 'reg': 5.0, 'epochs': 3}) ===
+  split    policy                 score  correct   cost  avg s  p90 s   time   mix s/m/l
+  id_test  always-small     0.114          49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  always-medium   -0.915          82.2%    70%   0.94   1.40    89%   0/100/0
+  id_test  always-large    -1.343          86.3%   100%   1.06   1.43   100%   0/0/100
+  id_test  rule            -0.229          70.8%    36%   0.52   1.00    49%   58/39/2
+  id_test  oracle           0.192          71.7%    16%   0.34   0.70    32%   77/20/3
+  id_test  ROUTER           0.114±0.000    49.2%     9%   0.27   0.45    26%   100/0/0
+  id_test  router beats the rule in 20/20 seeds
+  ood      always-small     0.222          52.8%     7%   0.22   0.39    20%   100/0/0
+  ood      always-medium   -0.856          85.6%    67%   0.97   1.51    90%   0/100/0
+  ood      always-large    -1.303          92.4%   100%   1.08   1.62   100%   0/0/100
+  ood      rule            -0.104          74.0%    32%   0.45   1.02    41%   65/35/0
+  ood      oracle           0.300          74.0%    13%   0.28   0.63    26%   79/20/1
+  ood      ROUTER           0.219±0.005    52.9%     7%   0.22   0.39    20%   100/0/0
+  ood      router beats the rule in 20/20 seeds
+
+saved results/latency_results.json and /Users/jayme/Downloads/MAYANK/files/results/latency.png

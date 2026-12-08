@@ -1,0 +1,2160 @@
+{
+  "cost_scale": 0.00014579160649819505,
+  "lambdas": [
+    0.0,
+    0.1,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "escalate_to": "large",
+  "results": {
+    "id_test|0.0|always-small": {
+      "accuracy": 0.4921,
+      "cost_per_query": 1.494e-05,
+      "cost_vs_always_large": 0.088,
+      "reward": 0.4921,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.271,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|0.0|always-medium": {
+      "accuracy": 0.8222,
+      "cost_per_query": 0.00011861,
+      "cost_vs_always_large": 0.6984,
+      "reward": 0.8222,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.941,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|0.0|always-large": {
+      "accuracy": 0.8635,
+      "cost_per_query": 0.00016982,
+      "cost_vs_always_large": 1.0,
+      "reward": 0.8635,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.057,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "id_test|0.0|small->escalate": {
+      "accuracy": 0.6,
+      "cost_per_query": 3.725e-05,
+      "cost_vs_always_large": 0.2193,
+      "reward": 0.6,
+      "escalation_rate": 0.127,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.412,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|0.0|small->repair->escalate": {
+      "accuracy": 0.5619,
+      "cost_per_query": 1.925e-05,
+      "cost_vs_always_large": 0.1133,
+      "reward": 0.5619,
+      "escalation_rate": 0.0095,
+      "repair_rate": 0.1238,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.335,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|0.0|medium->escalate": {
+      "accuracy": 0.8413,
+      "cost_per_query": 0.00014252,
+      "cost_vs_always_large": 0.8392,
+      "reward": 0.8413,
+      "escalation_rate": 0.0508,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.039,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|0.0|medium->repair->escalate": {
+      "accuracy": 0.8413,
+      "cost_per_query": 0.00014252,
+      "cost_vs_always_large": 0.8392,
+      "reward": 0.8413,
+      "escalation_rate": 0.0508,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.039,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|0.0|ORACLE (cheats)": {
+      "accuracy": 0.9079,
+      "cost_per_query": 5.495e-05,
+      "cost_vs_always_large": 0.3236,
+      "reward": 0.9079,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.49,
+      "entry_mix": {
+        "large": 0.063,
+        "medium": 0.298,
+        "small": 0.584,
+        "small+repair": 0.054
+      }
+    },
+    "id_test|0.1|always-small": {
+      "accuracy": 0.4921,
+      "cost_per_query": 1.494e-05,
+      "cost_vs_always_large": 0.088,
+      "reward": 0.4818,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.271,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|0.1|always-medium": {
+      "accuracy": 0.8222,
+      "cost_per_query": 0.00011861,
+      "cost_vs_always_large": 0.6984,
+      "reward": 0.7409,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.941,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|0.1|always-large": {
+      "accuracy": 0.8635,
+      "cost_per_query": 0.00016982,
+      "cost_vs_always_large": 1.0,
+      "reward": 0.747,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.057,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "id_test|0.1|small->escalate": {
+      "accuracy": 0.6,
+      "cost_per_query": 3.725e-05,
+      "cost_vs_always_large": 0.2193,
+      "reward": 0.5745,
+      "escalation_rate": 0.127,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.412,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|0.1|small->repair->escalate": {
+      "accuracy": 0.5619,
+      "cost_per_query": 1.925e-05,
+      "cost_vs_always_large": 0.1133,
+      "reward": 0.5487,
+      "escalation_rate": 0.0095,
+      "repair_rate": 0.1238,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.335,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|0.1|medium->escalate": {
+      "accuracy": 0.8413,
+      "cost_per_query": 0.00014252,
+      "cost_vs_always_large": 0.8392,
+      "reward": 0.7435,
+      "escalation_rate": 0.0508,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.039,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|0.1|medium->repair->escalate": {
+      "accuracy": 0.8413,
+      "cost_per_query": 0.00014252,
+      "cost_vs_always_large": 0.8392,
+      "reward": 0.7435,
+      "escalation_rate": 0.0508,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.039,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|0.1|ORACLE (cheats)": {
+      "accuracy": 0.9079,
+      "cost_per_query": 5.495e-05,
+      "cost_vs_always_large": 0.3236,
+      "reward": 0.8702,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.49,
+      "entry_mix": {
+        "large": 0.063,
+        "medium": 0.298,
+        "small": 0.584,
+        "small+repair": 0.054
+      }
+    },
+    "id_test|0.5|always-small": {
+      "accuracy": 0.4921,
+      "cost_per_query": 1.494e-05,
+      "cost_vs_always_large": 0.088,
+      "reward": 0.4408,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.271,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|0.5|always-medium": {
+      "accuracy": 0.8222,
+      "cost_per_query": 0.00011861,
+      "cost_vs_always_large": 0.6984,
+      "reward": 0.4154,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.941,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|0.5|always-large": {
+      "accuracy": 0.8635,
+      "cost_per_query": 0.00016982,
+      "cost_vs_always_large": 1.0,
+      "reward": 0.2811,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.057,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "id_test|0.5|small->escalate": {
+      "accuracy": 0.6,
+      "cost_per_query": 3.725e-05,
+      "cost_vs_always_large": 0.2193,
+      "reward": 0.4723,
+      "escalation_rate": 0.127,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.412,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|0.5|small->repair->escalate": {
+      "accuracy": 0.5619,
+      "cost_per_query": 1.925e-05,
+      "cost_vs_always_large": 0.1133,
+      "reward": 0.4959,
+      "escalation_rate": 0.0095,
+      "repair_rate": 0.1238,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.335,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|0.5|medium->escalate": {
+      "accuracy": 0.8413,
+      "cost_per_query": 0.00014252,
+      "cost_vs_always_large": 0.8392,
+      "reward": 0.3525,
+      "escalation_rate": 0.0508,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.039,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|0.5|medium->repair->escalate": {
+      "accuracy": 0.8413,
+      "cost_per_query": 0.00014252,
+      "cost_vs_always_large": 0.8392,
+      "reward": 0.3525,
+      "escalation_rate": 0.0508,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.039,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|0.5|ORACLE (cheats)": {
+      "accuracy": 0.9079,
+      "cost_per_query": 5.495e-05,
+      "cost_vs_always_large": 0.3236,
+      "reward": 0.7195,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.49,
+      "entry_mix": {
+        "large": 0.063,
+        "medium": 0.298,
+        "small": 0.584,
+        "small+repair": 0.054
+      }
+    },
+    "id_test|1.0|always-small": {
+      "accuracy": 0.4921,
+      "cost_per_query": 1.494e-05,
+      "cost_vs_always_large": 0.088,
+      "reward": 0.3896,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.271,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|1.0|always-medium": {
+      "accuracy": 0.8222,
+      "cost_per_query": 0.00011861,
+      "cost_vs_always_large": 0.6984,
+      "reward": 0.0087,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.941,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|1.0|always-large": {
+      "accuracy": 0.8635,
+      "cost_per_query": 0.00016982,
+      "cost_vs_always_large": 1.0,
+      "reward": -0.3013,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.057,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "id_test|1.0|small->escalate": {
+      "accuracy": 0.6,
+      "cost_per_query": 3.725e-05,
+      "cost_vs_always_large": 0.2193,
+      "reward": 0.3445,
+      "escalation_rate": 0.127,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.412,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|1.0|small->repair->escalate": {
+      "accuracy": 0.5619,
+      "cost_per_query": 1.925e-05,
+      "cost_vs_always_large": 0.1133,
+      "reward": 0.4299,
+      "escalation_rate": 0.0095,
+      "repair_rate": 0.1238,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.335,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|1.0|medium->escalate": {
+      "accuracy": 0.8413,
+      "cost_per_query": 0.00014252,
+      "cost_vs_always_large": 0.8392,
+      "reward": -0.1363,
+      "escalation_rate": 0.0508,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.039,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|1.0|medium->repair->escalate": {
+      "accuracy": 0.8413,
+      "cost_per_query": 0.00014252,
+      "cost_vs_always_large": 0.8392,
+      "reward": -0.1363,
+      "escalation_rate": 0.0508,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.039,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|1.0|ORACLE (cheats)": {
+      "accuracy": 0.9079,
+      "cost_per_query": 5.495e-05,
+      "cost_vs_always_large": 0.3236,
+      "reward": 0.5311,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.49,
+      "entry_mix": {
+        "large": 0.063,
+        "medium": 0.298,
+        "small": 0.584,
+        "small+repair": 0.054
+      }
+    },
+    "id_test|2.0|always-small": {
+      "accuracy": 0.4921,
+      "cost_per_query": 1.494e-05,
+      "cost_vs_always_large": 0.088,
+      "reward": 0.2871,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.271,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|2.0|always-medium": {
+      "accuracy": 0.8222,
+      "cost_per_query": 0.00011861,
+      "cost_vs_always_large": 0.6984,
+      "reward": -0.8049,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.941,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|2.0|always-large": {
+      "accuracy": 0.8635,
+      "cost_per_query": 0.00016982,
+      "cost_vs_always_large": 1.0,
+      "reward": -1.4662,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.057,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "id_test|2.0|small->escalate": {
+      "accuracy": 0.6,
+      "cost_per_query": 3.725e-05,
+      "cost_vs_always_large": 0.2193,
+      "reward": 0.089,
+      "escalation_rate": 0.127,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.412,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|2.0|small->repair->escalate": {
+      "accuracy": 0.5619,
+      "cost_per_query": 1.925e-05,
+      "cost_vs_always_large": 0.1133,
+      "reward": 0.2979,
+      "escalation_rate": 0.0095,
+      "repair_rate": 0.1238,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.335,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "id_test|2.0|medium->escalate": {
+      "accuracy": 0.8413,
+      "cost_per_query": 0.00014252,
+      "cost_vs_always_large": 0.8392,
+      "reward": -1.1138,
+      "escalation_rate": 0.0508,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.039,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|2.0|medium->repair->escalate": {
+      "accuracy": 0.8413,
+      "cost_per_query": 0.00014252,
+      "cost_vs_always_large": 0.8392,
+      "reward": -1.1138,
+      "escalation_rate": 0.0508,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.039,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "id_test|2.0|ORACLE (cheats)": {
+      "accuracy": 0.9079,
+      "cost_per_query": 5.495e-05,
+      "cost_vs_always_large": 0.3236,
+      "reward": 0.1542,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.49,
+      "entry_mix": {
+        "large": 0.063,
+        "medium": 0.298,
+        "small": 0.584,
+        "small+repair": 0.054
+      }
+    },
+    "ood|0.0|always-small": {
+      "accuracy": 0.528,
+      "cost_per_query": 1.253e-05,
+      "cost_vs_always_large": 0.0714,
+      "reward": 0.528,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.217,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|0.0|always-medium": {
+      "accuracy": 0.856,
+      "cost_per_query": 0.00011669,
+      "cost_vs_always_large": 0.6655,
+      "reward": 0.856,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.966,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|0.0|always-large": {
+      "accuracy": 0.924,
+      "cost_per_query": 0.00017534,
+      "cost_vs_always_large": 1.0,
+      "reward": 0.924,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.078,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "ood|0.0|small->escalate": {
+      "accuracy": 0.804,
+      "cost_per_query": 9.261e-05,
+      "cost_vs_always_large": 0.5282,
+      "reward": 0.804,
+      "escalation_rate": 0.296,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 0.589,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|0.0|small->repair->escalate": {
+      "accuracy": 0.786,
+      "cost_per_query": 8.655e-05,
+      "cost_vs_always_large": 0.4936,
+      "reward": 0.786,
+      "escalation_rate": 0.232,
+      "repair_rate": 0.072,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 0.568,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|0.0|medium->escalate": {
+      "accuracy": 0.91,
+      "cost_per_query": 0.00014589,
+      "cost_vs_always_large": 0.832,
+      "reward": 0.91,
+      "escalation_rate": 0.074,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.095,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|0.0|medium->repair->escalate": {
+      "accuracy": 0.91,
+      "cost_per_query": 0.00014589,
+      "cost_vs_always_large": 0.832,
+      "reward": 0.91,
+      "escalation_rate": 0.074,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.095,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|0.0|ORACLE (cheats)": {
+      "accuracy": 0.95,
+      "cost_per_query": 5.592e-05,
+      "cost_vs_always_large": 0.3189,
+      "reward": 0.95,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.521,
+      "entry_mix": {
+        "large": 0.064,
+        "medium": 0.316,
+        "small": 0.578,
+        "small+repair": 0.042
+      }
+    },
+    "ood|0.1|always-small": {
+      "accuracy": 0.528,
+      "cost_per_query": 1.253e-05,
+      "cost_vs_always_large": 0.0714,
+      "reward": 0.5194,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.217,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|0.1|always-medium": {
+      "accuracy": 0.856,
+      "cost_per_query": 0.00011669,
+      "cost_vs_always_large": 0.6655,
+      "reward": 0.776,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.966,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|0.1|always-large": {
+      "accuracy": 0.924,
+      "cost_per_query": 0.00017534,
+      "cost_vs_always_large": 1.0,
+      "reward": 0.8037,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.078,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "ood|0.1|small->escalate": {
+      "accuracy": 0.804,
+      "cost_per_query": 9.261e-05,
+      "cost_vs_always_large": 0.5282,
+      "reward": 0.7405,
+      "escalation_rate": 0.296,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 0.589,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|0.1|small->repair->escalate": {
+      "accuracy": 0.786,
+      "cost_per_query": 8.655e-05,
+      "cost_vs_always_large": 0.4936,
+      "reward": 0.7266,
+      "escalation_rate": 0.232,
+      "repair_rate": 0.072,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 0.568,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|0.1|medium->escalate": {
+      "accuracy": 0.91,
+      "cost_per_query": 0.00014589,
+      "cost_vs_always_large": 0.832,
+      "reward": 0.8099,
+      "escalation_rate": 0.074,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.095,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|0.1|medium->repair->escalate": {
+      "accuracy": 0.91,
+      "cost_per_query": 0.00014589,
+      "cost_vs_always_large": 0.832,
+      "reward": 0.8099,
+      "escalation_rate": 0.074,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.095,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|0.1|ORACLE (cheats)": {
+      "accuracy": 0.95,
+      "cost_per_query": 5.592e-05,
+      "cost_vs_always_large": 0.3189,
+      "reward": 0.9116,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.521,
+      "entry_mix": {
+        "large": 0.064,
+        "medium": 0.316,
+        "small": 0.578,
+        "small+repair": 0.042
+      }
+    },
+    "ood|0.5|always-small": {
+      "accuracy": 0.528,
+      "cost_per_query": 1.253e-05,
+      "cost_vs_always_large": 0.0714,
+      "reward": 0.485,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.217,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|0.5|always-medium": {
+      "accuracy": 0.856,
+      "cost_per_query": 0.00011669,
+      "cost_vs_always_large": 0.6655,
+      "reward": 0.4558,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.966,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|0.5|always-large": {
+      "accuracy": 0.924,
+      "cost_per_query": 0.00017534,
+      "cost_vs_always_large": 1.0,
+      "reward": 0.3226,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.078,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "ood|0.5|small->escalate": {
+      "accuracy": 0.804,
+      "cost_per_query": 9.261e-05,
+      "cost_vs_always_large": 0.5282,
+      "reward": 0.4864,
+      "escalation_rate": 0.296,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 0.589,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|0.5|small->repair->escalate": {
+      "accuracy": 0.786,
+      "cost_per_query": 8.655e-05,
+      "cost_vs_always_large": 0.4936,
+      "reward": 0.4892,
+      "escalation_rate": 0.232,
+      "repair_rate": 0.072,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 0.568,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|0.5|medium->escalate": {
+      "accuracy": 0.91,
+      "cost_per_query": 0.00014589,
+      "cost_vs_always_large": 0.832,
+      "reward": 0.4097,
+      "escalation_rate": 0.074,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.095,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|0.5|medium->repair->escalate": {
+      "accuracy": 0.91,
+      "cost_per_query": 0.00014589,
+      "cost_vs_always_large": 0.832,
+      "reward": 0.4097,
+      "escalation_rate": 0.074,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.095,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|0.5|ORACLE (cheats)": {
+      "accuracy": 0.95,
+      "cost_per_query": 5.592e-05,
+      "cost_vs_always_large": 0.3189,
+      "reward": 0.7582,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.521,
+      "entry_mix": {
+        "large": 0.064,
+        "medium": 0.316,
+        "small": 0.578,
+        "small+repair": 0.042
+      }
+    },
+    "ood|1.0|always-small": {
+      "accuracy": 0.528,
+      "cost_per_query": 1.253e-05,
+      "cost_vs_always_large": 0.0714,
+      "reward": 0.4421,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.217,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|1.0|always-medium": {
+      "accuracy": 0.856,
+      "cost_per_query": 0.00011669,
+      "cost_vs_always_large": 0.6655,
+      "reward": 0.0556,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.966,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|1.0|always-large": {
+      "accuracy": 0.924,
+      "cost_per_query": 0.00017534,
+      "cost_vs_always_large": 1.0,
+      "reward": -0.2787,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.078,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "ood|1.0|small->escalate": {
+      "accuracy": 0.804,
+      "cost_per_query": 9.261e-05,
+      "cost_vs_always_large": 0.5282,
+      "reward": 0.1688,
+      "escalation_rate": 0.296,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 0.589,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|1.0|small->repair->escalate": {
+      "accuracy": 0.786,
+      "cost_per_query": 8.655e-05,
+      "cost_vs_always_large": 0.4936,
+      "reward": 0.1924,
+      "escalation_rate": 0.232,
+      "repair_rate": 0.072,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 0.568,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|1.0|medium->escalate": {
+      "accuracy": 0.91,
+      "cost_per_query": 0.00014589,
+      "cost_vs_always_large": 0.832,
+      "reward": -0.0907,
+      "escalation_rate": 0.074,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.095,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|1.0|medium->repair->escalate": {
+      "accuracy": 0.91,
+      "cost_per_query": 0.00014589,
+      "cost_vs_always_large": 0.832,
+      "reward": -0.0907,
+      "escalation_rate": 0.074,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.095,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|1.0|ORACLE (cheats)": {
+      "accuracy": 0.95,
+      "cost_per_query": 5.592e-05,
+      "cost_vs_always_large": 0.3189,
+      "reward": 0.5664,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.521,
+      "entry_mix": {
+        "large": 0.064,
+        "medium": 0.316,
+        "small": 0.578,
+        "small+repair": 0.042
+      }
+    },
+    "ood|2.0|always-small": {
+      "accuracy": 0.528,
+      "cost_per_query": 1.253e-05,
+      "cost_vs_always_large": 0.0714,
+      "reward": 0.3561,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.217,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|2.0|always-medium": {
+      "accuracy": 0.856,
+      "cost_per_query": 0.00011669,
+      "cost_vs_always_large": 0.6655,
+      "reward": -0.7447,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.966,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|2.0|always-large": {
+      "accuracy": 0.924,
+      "cost_per_query": 0.00017534,
+      "cost_vs_always_large": 1.0,
+      "reward": -1.4814,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.078,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "ood|2.0|small->escalate": {
+      "accuracy": 0.804,
+      "cost_per_query": 9.261e-05,
+      "cost_vs_always_large": 0.5282,
+      "reward": -0.4664,
+      "escalation_rate": 0.296,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 0.589,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|2.0|small->repair->escalate": {
+      "accuracy": 0.786,
+      "cost_per_query": 8.655e-05,
+      "cost_vs_always_large": 0.4936,
+      "reward": -0.4013,
+      "escalation_rate": 0.232,
+      "repair_rate": 0.072,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 0.568,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "ood|2.0|medium->escalate": {
+      "accuracy": 0.91,
+      "cost_per_query": 0.00014589,
+      "cost_vs_always_large": 0.832,
+      "reward": -1.0914,
+      "escalation_rate": 0.074,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.095,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|2.0|medium->repair->escalate": {
+      "accuracy": 0.91,
+      "cost_per_query": 0.00014589,
+      "cost_vs_always_large": 0.832,
+      "reward": -1.0914,
+      "escalation_rate": 0.074,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.095,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "ood|2.0|ORACLE (cheats)": {
+      "accuracy": 0.95,
+      "cost_per_query": 5.592e-05,
+      "cost_vs_always_large": 0.3189,
+      "reward": 0.1828,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.521,
+      "entry_mix": {
+        "large": 0.064,
+        "medium": 0.316,
+        "small": 0.578,
+        "small+repair": 0.042
+      }
+    },
+    "train|0.0|always-small": {
+      "accuracy": 0.5062,
+      "cost_per_query": 1.491e-05,
+      "cost_vs_always_large": 0.0932,
+      "reward": 0.5062,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.258,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|0.0|always-medium": {
+      "accuracy": 0.8313,
+      "cost_per_query": 0.00011695,
+      "cost_vs_always_large": 0.7305,
+      "reward": 0.8313,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.995,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|0.0|always-large": {
+      "accuracy": 0.882,
+      "cost_per_query": 0.00016009,
+      "cost_vs_always_large": 1.0,
+      "reward": 0.882,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.061,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "train|0.0|small->escalate": {
+      "accuracy": 0.5871,
+      "cost_per_query": 2.842e-05,
+      "cost_vs_always_large": 0.1775,
+      "reward": 0.5871,
+      "escalation_rate": 0.0878,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.336,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|0.0|small->repair->escalate": {
+      "accuracy": 0.5624,
+      "cost_per_query": 1.849e-05,
+      "cost_vs_always_large": 0.1155,
+      "reward": 0.5624,
+      "escalation_rate": 0.0123,
+      "repair_rate": 0.0823,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.298,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|0.0|medium->escalate": {
+      "accuracy": 0.8519,
+      "cost_per_query": 0.00013078,
+      "cost_vs_always_large": 0.8169,
+      "reward": 0.8519,
+      "escalation_rate": 0.048,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 1.062,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|0.0|medium->repair->escalate": {
+      "accuracy": 0.8519,
+      "cost_per_query": 0.00013078,
+      "cost_vs_always_large": 0.8169,
+      "reward": 0.8519,
+      "escalation_rate": 0.048,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 1.062,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|0.0|ORACLE (cheats)": {
+      "accuracy": 0.9053,
+      "cost_per_query": 5.2e-05,
+      "cost_vs_always_large": 0.3248,
+      "reward": 0.9053,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.495,
+      "entry_mix": {
+        "large": 0.07,
+        "medium": 0.287,
+        "small": 0.601,
+        "small+repair": 0.043
+      }
+    },
+    "train|0.1|always-small": {
+      "accuracy": 0.5062,
+      "cost_per_query": 1.491e-05,
+      "cost_vs_always_large": 0.0932,
+      "reward": 0.4959,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.258,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|0.1|always-medium": {
+      "accuracy": 0.8313,
+      "cost_per_query": 0.00011695,
+      "cost_vs_always_large": 0.7305,
+      "reward": 0.7511,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.995,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|0.1|always-large": {
+      "accuracy": 0.882,
+      "cost_per_query": 0.00016009,
+      "cost_vs_always_large": 1.0,
+      "reward": 0.7722,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.061,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "train|0.1|small->escalate": {
+      "accuracy": 0.5871,
+      "cost_per_query": 2.842e-05,
+      "cost_vs_always_large": 0.1775,
+      "reward": 0.5676,
+      "escalation_rate": 0.0878,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.336,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|0.1|small->repair->escalate": {
+      "accuracy": 0.5624,
+      "cost_per_query": 1.849e-05,
+      "cost_vs_always_large": 0.1155,
+      "reward": 0.5497,
+      "escalation_rate": 0.0123,
+      "repair_rate": 0.0823,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.298,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|0.1|medium->escalate": {
+      "accuracy": 0.8519,
+      "cost_per_query": 0.00013078,
+      "cost_vs_always_large": 0.8169,
+      "reward": 0.7622,
+      "escalation_rate": 0.048,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 1.062,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|0.1|medium->repair->escalate": {
+      "accuracy": 0.8519,
+      "cost_per_query": 0.00013078,
+      "cost_vs_always_large": 0.8169,
+      "reward": 0.7622,
+      "escalation_rate": 0.048,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 1.062,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|0.1|ORACLE (cheats)": {
+      "accuracy": 0.9053,
+      "cost_per_query": 5.2e-05,
+      "cost_vs_always_large": 0.3248,
+      "reward": 0.8697,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.495,
+      "entry_mix": {
+        "large": 0.07,
+        "medium": 0.287,
+        "small": 0.601,
+        "small+repair": 0.043
+      }
+    },
+    "train|0.5|always-small": {
+      "accuracy": 0.5062,
+      "cost_per_query": 1.491e-05,
+      "cost_vs_always_large": 0.0932,
+      "reward": 0.455,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.258,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|0.5|always-medium": {
+      "accuracy": 0.8313,
+      "cost_per_query": 0.00011695,
+      "cost_vs_always_large": 0.7305,
+      "reward": 0.4302,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.995,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|0.5|always-large": {
+      "accuracy": 0.882,
+      "cost_per_query": 0.00016009,
+      "cost_vs_always_large": 1.0,
+      "reward": 0.333,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.061,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "train|0.5|small->escalate": {
+      "accuracy": 0.5871,
+      "cost_per_query": 2.842e-05,
+      "cost_vs_always_large": 0.1775,
+      "reward": 0.4896,
+      "escalation_rate": 0.0878,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.336,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|0.5|small->repair->escalate": {
+      "accuracy": 0.5624,
+      "cost_per_query": 1.849e-05,
+      "cost_vs_always_large": 0.1155,
+      "reward": 0.499,
+      "escalation_rate": 0.0123,
+      "repair_rate": 0.0823,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.298,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|0.5|medium->escalate": {
+      "accuracy": 0.8519,
+      "cost_per_query": 0.00013078,
+      "cost_vs_always_large": 0.8169,
+      "reward": 0.4033,
+      "escalation_rate": 0.048,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 1.062,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|0.5|medium->repair->escalate": {
+      "accuracy": 0.8519,
+      "cost_per_query": 0.00013078,
+      "cost_vs_always_large": 0.8169,
+      "reward": 0.4033,
+      "escalation_rate": 0.048,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 1.062,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|0.5|ORACLE (cheats)": {
+      "accuracy": 0.9053,
+      "cost_per_query": 5.2e-05,
+      "cost_vs_always_large": 0.3248,
+      "reward": 0.727,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.495,
+      "entry_mix": {
+        "large": 0.07,
+        "medium": 0.287,
+        "small": 0.601,
+        "small+repair": 0.043
+      }
+    },
+    "train|1.0|always-small": {
+      "accuracy": 0.5062,
+      "cost_per_query": 1.491e-05,
+      "cost_vs_always_large": 0.0932,
+      "reward": 0.4039,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.258,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|1.0|always-medium": {
+      "accuracy": 0.8313,
+      "cost_per_query": 0.00011695,
+      "cost_vs_always_large": 0.7305,
+      "reward": 0.0291,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.995,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|1.0|always-large": {
+      "accuracy": 0.882,
+      "cost_per_query": 0.00016009,
+      "cost_vs_always_large": 1.0,
+      "reward": -0.2161,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.061,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "train|1.0|small->escalate": {
+      "accuracy": 0.5871,
+      "cost_per_query": 2.842e-05,
+      "cost_vs_always_large": 0.1775,
+      "reward": 0.3922,
+      "escalation_rate": 0.0878,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.336,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|1.0|small->repair->escalate": {
+      "accuracy": 0.5624,
+      "cost_per_query": 1.849e-05,
+      "cost_vs_always_large": 0.1155,
+      "reward": 0.4356,
+      "escalation_rate": 0.0123,
+      "repair_rate": 0.0823,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.298,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|1.0|medium->escalate": {
+      "accuracy": 0.8519,
+      "cost_per_query": 0.00013078,
+      "cost_vs_always_large": 0.8169,
+      "reward": -0.0452,
+      "escalation_rate": 0.048,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 1.062,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|1.0|medium->repair->escalate": {
+      "accuracy": 0.8519,
+      "cost_per_query": 0.00013078,
+      "cost_vs_always_large": 0.8169,
+      "reward": -0.0452,
+      "escalation_rate": 0.048,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 1.062,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|1.0|ORACLE (cheats)": {
+      "accuracy": 0.9053,
+      "cost_per_query": 5.2e-05,
+      "cost_vs_always_large": 0.3248,
+      "reward": 0.5487,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.495,
+      "entry_mix": {
+        "large": 0.07,
+        "medium": 0.287,
+        "small": 0.601,
+        "small+repair": 0.043
+      }
+    },
+    "train|2.0|always-small": {
+      "accuracy": 0.5062,
+      "cost_per_query": 1.491e-05,
+      "cost_vs_always_large": 0.0932,
+      "reward": 0.3016,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.258,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|2.0|always-medium": {
+      "accuracy": 0.8313,
+      "cost_per_query": 0.00011695,
+      "cost_vs_always_large": 0.7305,
+      "reward": -0.7731,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.995,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|2.0|always-large": {
+      "accuracy": 0.882,
+      "cost_per_query": 0.00016009,
+      "cost_vs_always_large": 1.0,
+      "reward": -1.3142,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.061,
+      "entry_mix": {
+        "large": 1.0
+      }
+    },
+    "train|2.0|small->escalate": {
+      "accuracy": 0.5871,
+      "cost_per_query": 2.842e-05,
+      "cost_vs_always_large": 0.1775,
+      "reward": 0.1972,
+      "escalation_rate": 0.0878,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.336,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|2.0|small->repair->escalate": {
+      "accuracy": 0.5624,
+      "cost_per_query": 1.849e-05,
+      "cost_vs_always_large": 0.1155,
+      "reward": 0.3088,
+      "escalation_rate": 0.0123,
+      "repair_rate": 0.0823,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.298,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "train|2.0|medium->escalate": {
+      "accuracy": 0.8519,
+      "cost_per_query": 0.00013078,
+      "cost_vs_always_large": 0.8169,
+      "reward": -0.9422,
+      "escalation_rate": 0.048,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 1.062,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|2.0|medium->repair->escalate": {
+      "accuracy": 0.8519,
+      "cost_per_query": 0.00013078,
+      "cost_vs_always_large": 0.8169,
+      "reward": -0.9422,
+      "escalation_rate": 0.048,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 1.062,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "train|2.0|ORACLE (cheats)": {
+      "accuracy": 0.9053,
+      "cost_per_query": 5.2e-05,
+      "cost_vs_always_large": 0.3248,
+      "reward": 0.192,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.495,
+      "entry_mix": {
+        "large": 0.07,
+        "medium": 0.287,
+        "small": 0.601,
+        "small+repair": 0.043
+      }
+    },
+    "source:arc_challenge|0.5|always-small": {
+      "accuracy": 0.695,
+      "cost_per_query": 7.86e-06,
+      "cost_vs_always_large": 0.0785,
+      "reward": 0.668,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.176,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:arc_challenge|0.5|always-medium": {
+      "accuracy": 0.96,
+      "cost_per_query": 5.839e-05,
+      "cost_vs_always_large": 0.5834,
+      "reward": 0.7597,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.916,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:arc_challenge|0.5|small->repair->escalate": {
+      "accuracy": 0.78,
+      "cost_per_query": 1.187e-05,
+      "cost_vs_always_large": 0.1186,
+      "reward": 0.7393,
+      "escalation_rate": 0.025,
+      "repair_rate": 0.13,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.238,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:arc_challenge|0.5|medium->escalate": {
+      "accuracy": 0.96,
+      "cost_per_query": 5.839e-05,
+      "cost_vs_always_large": 0.5834,
+      "reward": 0.7597,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.916,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:arc_challenge|0.5|ORACLE (cheats)": {
+      "accuracy": 0.98,
+      "cost_per_query": 2.059e-05,
+      "cost_vs_always_large": 0.2057,
+      "reward": 0.9094,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.435,
+      "entry_mix": {
+        "large": 0.03,
+        "medium": 0.195,
+        "small": 0.715,
+        "small+repair": 0.06
+      }
+    },
+    "source:arc_easy|0.5|always-small": {
+      "accuracy": 0.7167,
+      "cost_per_query": 5.88e-06,
+      "cost_vs_always_large": 0.0669,
+      "reward": 0.6965,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.201,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:arc_easy|0.5|always-medium": {
+      "accuracy": 0.9833,
+      "cost_per_query": 4.306e-05,
+      "cost_vs_always_large": 0.4901,
+      "reward": 0.8356,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.579,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:arc_easy|0.5|small->repair->escalate": {
+      "accuracy": 0.8667,
+      "cost_per_query": 9.66e-06,
+      "cost_vs_always_large": 0.1099,
+      "reward": 0.8335,
+      "escalation_rate": 0.0167,
+      "repair_rate": 0.1833,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.245,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:arc_easy|0.5|medium->escalate": {
+      "accuracy": 0.9833,
+      "cost_per_query": 4.306e-05,
+      "cost_vs_always_large": 0.4901,
+      "reward": 0.8356,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.579,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:arc_easy|0.5|ORACLE (cheats)": {
+      "accuracy": 1.0,
+      "cost_per_query": 1.483e-05,
+      "cost_vs_always_large": 0.1688,
+      "reward": 0.9491,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.282,
+      "entry_mix": {
+        "large": 0.033,
+        "medium": 0.117,
+        "small": 0.717,
+        "small+repair": 0.133
+      }
+    },
+    "source:gsm8k|0.5|always-small": {
+      "accuracy": 0.5778,
+      "cost_per_query": 2.35e-05,
+      "cost_vs_always_large": 0.1286,
+      "reward": 0.4972,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.33,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:gsm8k|0.5|always-medium": {
+      "accuracy": 0.9556,
+      "cost_per_query": 0.00010731,
+      "cost_vs_always_large": 0.5872,
+      "reward": 0.5875,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.847,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:gsm8k|0.5|small->repair->escalate": {
+      "accuracy": 0.5889,
+      "cost_per_query": 2.558e-05,
+      "cost_vs_always_large": 0.14,
+      "reward": 0.5012,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0778,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.351,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:gsm8k|0.5|medium->escalate": {
+      "accuracy": 0.9889,
+      "cost_per_query": 0.00012626,
+      "cost_vs_always_large": 0.6909,
+      "reward": 0.5559,
+      "escalation_rate": 0.0333,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.92,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:gsm8k|0.5|ORACLE (cheats)": {
+      "accuracy": 1.0,
+      "cost_per_query": 6.88e-05,
+      "cost_vs_always_large": 0.3765,
+      "reward": 0.764,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.563,
+      "entry_mix": {
+        "large": 0.044,
+        "medium": 0.367,
+        "small": 0.578,
+        "small+repair": 0.011
+      }
+    },
+    "source:humaneval|0.5|always-small": {
+      "accuracy": 0.1,
+      "cost_per_query": 3.544e-05,
+      "cost_vs_always_large": 0.1108,
+      "reward": -0.0216,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.488,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:humaneval|0.5|always-medium": {
+      "accuracy": 0.9667,
+      "cost_per_query": 0.0001937,
+      "cost_vs_always_large": 0.6053,
+      "reward": 0.3024,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.119,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:humaneval|0.5|small->repair->escalate": {
+      "accuracy": 0.1333,
+      "cost_per_query": 4.882e-05,
+      "cost_vs_always_large": 0.1526,
+      "reward": -0.0341,
+      "escalation_rate": 0.0333,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.553,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:humaneval|0.5|medium->escalate": {
+      "accuracy": 1.0,
+      "cost_per_query": 0.00020934,
+      "cost_vs_always_large": 0.6542,
+      "reward": 0.2821,
+      "escalation_rate": 0.0333,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.185,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:humaneval|0.5|ORACLE (cheats)": {
+      "accuracy": 1.0,
+      "cost_per_query": 0.00018204,
+      "cost_vs_always_large": 0.5689,
+      "reward": 0.3757,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.045,
+      "entry_mix": {
+        "large": 0.067,
+        "medium": 0.833,
+        "small": 0.1
+      }
+    },
+    "source:mbpp|0.5|always-small": {
+      "accuracy": 0.2667,
+      "cost_per_query": 2.74e-05,
+      "cost_vs_always_large": 0.0937,
+      "reward": 0.1727,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.346,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:mbpp|0.5|always-medium": {
+      "accuracy": 0.9,
+      "cost_per_query": 0.00015997,
+      "cost_vs_always_large": 0.5473,
+      "reward": 0.3514,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.012,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:mbpp|0.5|small->repair->escalate": {
+      "accuracy": 0.9533,
+      "cost_per_query": 0.00026832,
+      "cost_vs_always_large": 0.918,
+      "reward": 0.0331,
+      "escalation_rate": 0.74,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 1,
+      "seconds_per_query": 1.409,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:mbpp|0.5|medium->escalate": {
+      "accuracy": 0.9667,
+      "cost_per_query": 0.00022276,
+      "cost_vs_always_large": 0.7621,
+      "reward": 0.2027,
+      "escalation_rate": 0.1,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.256,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:mbpp|0.5|ORACLE (cheats)": {
+      "accuracy": 0.9667,
+      "cost_per_query": 0.00012535,
+      "cost_vs_always_large": 0.4289,
+      "reward": 0.5368,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.803,
+      "entry_mix": {
+        "large": 0.073,
+        "medium": 0.627,
+        "small": 0.3
+      }
+    },
+    "source:mmlu|0.5|always-small": {
+      "accuracy": 0.5222,
+      "cost_per_query": 1.078e-05,
+      "cost_vs_always_large": 0.0743,
+      "reward": 0.4852,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.197,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:mmlu|0.5|always-medium": {
+      "accuracy": 0.8,
+      "cost_per_query": 0.00012136,
+      "cost_vs_always_large": 0.8357,
+      "reward": 0.3838,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.121,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:mmlu|0.5|small->repair->escalate": {
+      "accuracy": 0.6222,
+      "cost_per_query": 1.628e-05,
+      "cost_vs_always_large": 0.1121,
+      "reward": 0.5664,
+      "escalation_rate": 0.0111,
+      "repair_rate": 0.1667,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.325,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:mmlu|0.5|medium->escalate": {
+      "accuracy": 0.8111,
+      "cost_per_query": 0.00013956,
+      "cost_vs_always_large": 0.961,
+      "reward": 0.3325,
+      "escalation_rate": 0.0444,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.195,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:mmlu|0.5|ORACLE (cheats)": {
+      "accuracy": 0.9222,
+      "cost_per_query": 3.776e-05,
+      "cost_vs_always_large": 0.26,
+      "reward": 0.7927,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.413,
+      "entry_mix": {
+        "large": 0.078,
+        "medium": 0.256,
+        "small": 0.6,
+        "small+repair": 0.067
+      }
+    },
+    "source:nq_open|0.5|always-small": {
+      "accuracy": 0.2222,
+      "cost_per_query": 4.56e-06,
+      "cost_vs_always_large": 0.0225,
+      "reward": 0.2066,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.251,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:nq_open|0.5|always-medium": {
+      "accuracy": 0.2889,
+      "cost_per_query": 0.0001864,
+      "cost_vs_always_large": 0.9213,
+      "reward": -0.3504,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.135,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:nq_open|0.5|small->repair->escalate": {
+      "accuracy": 0.2667,
+      "cost_per_query": 5.58e-06,
+      "cost_vs_always_large": 0.0276,
+      "reward": 0.2475,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.1333,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.299,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:nq_open|0.5|medium->escalate": {
+      "accuracy": 0.3111,
+      "cost_per_query": 0.00026901,
+      "cost_vs_always_large": 1.3296,
+      "reward": -0.6115,
+      "escalation_rate": 0.1778,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.484,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:nq_open|0.5|ORACLE (cheats)": {
+      "accuracy": 0.5111,
+      "cost_per_query": 3.037e-05,
+      "cost_vs_always_large": 0.1501,
+      "reward": 0.407,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.405,
+      "entry_mix": {
+        "large": 0.111,
+        "medium": 0.133,
+        "small": 0.711,
+        "small+repair": 0.044
+      }
+    },
+    "source:triviaqa|0.5|always-small": {
+      "accuracy": 0.5667,
+      "cost_per_query": 3.88e-06,
+      "cost_vs_always_large": 0.0245,
+      "reward": 0.5534,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.142,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:triviaqa|0.5|always-medium": {
+      "accuracy": 0.6733,
+      "cost_per_query": 0.00015113,
+      "cost_vs_always_large": 0.952,
+      "reward": 0.155,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.986,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:triviaqa|0.5|small->repair->escalate": {
+      "accuracy": 0.6267,
+      "cost_per_query": 4.34e-06,
+      "cost_vs_always_large": 0.0273,
+      "reward": 0.6118,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0667,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.168,
+      "entry_mix": {
+        "small": 1.0
+      }
+    },
+    "source:triviaqa|0.5|medium->escalate": {
+      "accuracy": 0.7867,
+      "cost_per_query": 0.00018569,
+      "cost_vs_always_large": 1.1697,
+      "reward": 0.1498,
+      "escalation_rate": 0.1467,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 1.173,
+      "entry_mix": {
+        "medium": 1.0
+      }
+    },
+    "source:triviaqa|0.5|ORACLE (cheats)": {
+      "accuracy": 0.8933,
+      "cost_per_query": 3.361e-05,
+      "cost_vs_always_large": 0.2117,
+      "reward": 0.7781,
+      "escalation_rate": 0.0,
+      "repair_rate": 0.0,
+      "wasted_second_calls": 0,
+      "seconds_per_query": 0.352,
+      "entry_mix": {
+        "large": 0.1,
+        "medium": 0.167,
+        "small": 0.673,
+        "small+repair": 0.06
+      }
+    }
+  }
+}

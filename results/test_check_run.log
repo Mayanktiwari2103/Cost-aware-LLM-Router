@@ -1,0 +1,58 @@
+questions with visible tests: 151 ({np.str_('humaneval'): np.int64(1), np.str_('mbpp'): np.int64(150)})
+visible-test check agrees with the grade on 99.3% of small/medium answers (MBPP: same tests, so ~100% expected)
+
+=== lambda=0.1 id_test (n=315) ===
+  router              score  0.758 correct  84.8% cost  77% time 0.94s escalated 0.0%
+  router+retry        score  0.765 correct  86.0% cost  81% time 0.96s escalated 1.2%
+  router+retry+tests  score  0.765 correct  86.0% cost  81% time 0.96s escalated 1.2%
+  always-large        score  0.747 correct  86.3% cost 100% time 1.06s escalated 0.0%
+
+=== lambda=0.1 ood (n=500) ===
+  router              score  0.820 correct  90.8% cost  73% time 0.97s escalated 0.0%
+  router+retry        score  0.823 correct  92.2% cost  82% time 1.03s escalated 2.2%
+  router+retry+tests  score  0.828 correct  92.8% cost  83% time 1.04s escalated 2.8%
+  always-large        score  0.804 correct  92.4% cost 100% time 1.08s escalated 0.0%
+
+=== lambda=0.1 mbpp (n=150) ===
+  router              score  0.789 correct  90.0% cost  55% time 1.01s escalated 0.0%
+  router+retry        score  0.799 correct  94.7% cost  74% time 1.21s escalated 7.3%
+  router+retry+tests  score  0.813 correct  96.7% cost  77% time 1.25s escalated 9.4%
+  always-large        score  0.753 correct  95.3% cost 100% time 1.34s escalated 0.0%
+
+=== lambda=0.5 id_test (n=315) ===
+  router              score  0.501 correct  73.9% cost  41% time 0.62s escalated 0.0%
+  router+retry        score  0.487 correct  75.2% cost  46% time 0.65s escalated 1.5%
+  router+retry+tests  score  0.487 correct  75.2% cost  46% time 0.65s escalated 1.5%
+  always-large        score  0.281 correct  86.3% cost 100% time 1.06s escalated 0.0%
+
+=== lambda=0.5 ood (n=500) ===
+  router              score  0.565 correct  79.7% cost  39% time 0.60s escalated 0.0%
+  router+retry        score  0.524 correct  81.2% cost  48% time 0.66s escalated 2.3%
+  router+retry+tests  score  0.521 correct  81.9% cost  50% time 0.68s escalated 3.2%
+  always-large        score  0.323 correct  92.4% cost 100% time 1.08s escalated 0.0%
+
+=== lambda=0.5 mbpp (n=150) ===
+  router              score  0.349 correct  89.5% cost  54% time 1.00s escalated 0.0%
+  router+retry        score  0.212 correct  94.1% cost  73% time 1.20s escalated 7.3%
+  router+retry+tests  score  0.202 correct  96.7% cost  76% time 1.25s escalated 10.5%
+  always-large        score -0.049 correct  95.3% cost 100% time 1.34s escalated 0.0%
+
+=== lambda=1 id_test (n=315) ===
+  router              score  0.385 correct  52.7% cost  12% time 0.31s escalated 0.0%
+  router+retry        score  0.375 correct  53.2% cost  13% time 0.32s escalated 0.5%
+  router+retry+tests  score  0.375 correct  53.2% cost  13% time 0.32s escalated 0.5%
+  always-large        score -0.301 correct  86.3% cost 100% time 1.06s escalated 0.0%
+
+=== lambda=1 ood (n=500) ===
+  router              score  0.411 correct  60.2% cost  16% time 0.30s escalated 0.0%
+  router+retry        score  0.372 correct  60.9% cost  20% time 0.32s escalated 1.0%
+  router+retry+tests  score  0.187 correct  74.3% cost  46% time 0.53s escalated 15.6%
+  always-large        score -0.279 correct  92.4% cost 100% time 1.08s escalated 0.0%
+
+=== lambda=1 mbpp (n=150) ===
+  router              score -0.018 correct  49.4% cost  26% time 0.58s escalated 0.0%
+  router+retry        score -0.151 correct  51.1% cost  33% time 0.66s escalated 2.8%
+  router+retry+tests  score -0.766 correct  95.8% cost  86% time 1.35s escalated 51.3%
+  always-large        score -1.052 correct  95.3% cost 100% time 1.34s escalated 0.0%
+
+saved results/test_check_results.json

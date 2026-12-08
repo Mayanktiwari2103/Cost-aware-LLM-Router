@@ -1,0 +1,564 @@
+{
+  "lambdas": [
+    0.0,
+    0.1,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "seeds": 20,
+  "use_repair": true,
+  "escalate_to": "large",
+  "results": {
+    "id_test|0.0|router-alone": {
+      "reward_mean": 0.8611111111111113,
+      "reward_std": 0.004123930494211645,
+      "accuracy": 0.8611111111111113,
+      "cost_vs_always_large": 0.9731469382490341,
+      "escalation_rate": 0.0,
+      "entry_mix": {
+        "small": 0.0,
+        "medium": 0.06603174603174602,
+        "large": 0.933968253968254
+      },
+      "config": {
+        "features": "k4",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "id_test|0.0|router+cascade": {
+      "reward_mean": 0.8631746031746033,
+      "reward_std": 0.0013837774423938838,
+      "accuracy": 0.8631746031746033,
+      "cost_vs_always_large": 0.9829992765530274,
+      "escalation_rate": 0.0031746031746031746,
+      "entry_mix": {
+        "small": 0.0,
+        "medium": 0.06603174603174602,
+        "large": 0.933968253968254
+      },
+      "config": {
+        "features": "k4",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "id_test|0.0|cascade-aware": {
+      "reward_mean": 0.8609523809523811,
+      "reward_std": 0.005819143739626481,
+      "accuracy": 0.8609523809523811,
+      "cost_vs_always_large": 0.9805496514555865,
+      "escalation_rate": 0.005714285714285715,
+      "entry_mix": {
+        "small": 0.0,
+        "medium": 0.11936507936507938,
+        "large": 0.8806349206349207
+      },
+      "config": {
+        "features": "k4",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "id_test|0.0|wins_vs_router_alone": 5,
+    "ood|0.0|router-alone": {
+      "reward_mean": 0.9216,
+      "reward_std": 0.010461357464497627,
+      "accuracy": 0.9216,
+      "cost_vs_always_large": 0.9979919005343183,
+      "escalation_rate": 0.0,
+      "entry_mix": {
+        "small": 0.0,
+        "medium": 0.0172,
+        "large": 0.9827999999999999
+      },
+      "config": {
+        "features": "k4",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "ood|0.0|router+cascade": {
+      "reward_mean": 0.9232999999999999,
+      "reward_std": 0.003051229260478474,
+      "accuracy": 0.9232999999999999,
+      "cost_vs_always_large": 1.0009483594903528,
+      "escalation_rate": 0.0021999999999999997,
+      "entry_mix": {
+        "small": 0.0,
+        "medium": 0.0172,
+        "large": 0.9827999999999999
+      },
+      "config": {
+        "features": "k4",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "ood|0.0|cascade-aware": {
+      "reward_mean": 0.9222000000000001,
+      "reward_std": 0.004237924020083422,
+      "accuracy": 0.9222000000000001,
+      "cost_vs_always_large": 0.9936952828397061,
+      "escalation_rate": 0.0046,
+      "entry_mix": {
+        "small": 0.0,
+        "medium": 0.0728,
+        "large": 0.9272
+      },
+      "config": {
+        "features": "k4",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "ood|0.0|wins_vs_router_alone": 1,
+    "id_test|0.1|router-alone": {
+      "reward_mean": 0.7576855664755492,
+      "reward_std": 0.002311686812212569,
+      "accuracy": 0.8458730158730159,
+      "cost_vs_always_large": 0.7570866631522472,
+      "escalation_rate": 0.0,
+      "entry_mix": {
+        "small": 0.006031746031746032,
+        "medium": 0.542063492063492,
+        "large": 0.4519047619047619
+      },
+      "config": {
+        "features": "k8",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 3
+      }
+    },
+    "id_test|0.1|router+cascade": {
+      "reward_mean": 0.7660961546805901,
+      "reward_std": 0.0035372810699638656,
+      "accuracy": 0.8592063492063493,
+      "cost_vs_always_large": 0.7993482855054502,
+      "escalation_rate": 0.013333333333333332,
+      "entry_mix": {
+        "small": 0.006031746031746032,
+        "medium": 0.542063492063492,
+        "large": 0.4519047619047619
+      },
+      "config": {
+        "features": "k8",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 3
+      }
+    },
+    "id_test|0.1|cascade-aware": {
+      "reward_mean": 0.7646858104629419,
+      "reward_std": 0.0042092001954966325,
+      "accuracy": 0.8592063492063493,
+      "cost_vs_always_large": 0.8114560491943941,
+      "escalation_rate": 0.013015873015873017,
+      "entry_mix": {
+        "small": 0.0,
+        "medium": 0.5284126984126983,
+        "large": 0.4715873015873016
+      },
+      "config": {
+        "features": "k8",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 3
+      }
+    },
+    "id_test|0.1|wins_vs_router_alone": 18,
+    "ood|0.1|router-alone": {
+      "reward_mean": 0.8184782860952685,
+      "reward_std": 0.008966368628511521,
+      "accuracy": 0.9039000000000001,
+      "cost_vs_always_large": 0.7102441473917973,
+      "escalation_rate": 0.0,
+      "entry_mix": {
+        "small": 0.0128,
+        "medium": 0.5322,
+        "large": 0.45499999999999996
+      },
+      "config": {
+        "features": "k8",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 3
+      }
+    },
+    "ood|0.1|router+cascade": {
+      "reward_mean": 0.8267445952886365,
+      "reward_std": 0.005580389002872463,
+      "accuracy": 0.9250000000000002,
+      "cost_vs_always_large": 0.816950666942694,
+      "escalation_rate": 0.028500000000000004,
+      "entry_mix": {
+        "small": 0.0128,
+        "medium": 0.5322,
+        "large": 0.45499999999999996
+      },
+      "config": {
+        "features": "k8",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 3
+      }
+    },
+    "ood|0.1|cascade-aware": {
+      "reward_mean": 0.8278296563699608,
+      "reward_std": 0.0003919911505058204,
+      "accuracy": 0.9278000000000002,
+      "cost_vs_always_large": 0.8312096331287648,
+      "escalation_rate": 0.0284,
+      "entry_mix": {
+        "small": 0.0,
+        "medium": 0.5209,
+        "large": 0.47909999999999997
+      },
+      "config": {
+        "features": "k8",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 3
+      }
+    },
+    "ood|0.1|wins_vs_router_alone": 20,
+    "id_test|0.5|router-alone": {
+      "reward_mean": 0.500671130135882,
+      "reward_std": 0.006987480060864506,
+      "accuracy": 0.7390476190476191,
+      "cost_vs_always_large": 0.4092910313138508,
+      "escalation_rate": 0.0,
+      "entry_mix": {
+        "small": 0.38968253968253974,
+        "medium": 0.6041269841269841,
+        "large": 0.006190476190476191
+      },
+      "config": {
+        "features": "k6",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "id_test|0.5|router+cascade": {
+      "reward_mean": 0.518051258518204,
+      "reward_std": 0.015443751703135049,
+      "accuracy": 0.78984126984127,
+      "cost_vs_always_large": 0.4666618530337102,
+      "escalation_rate": 0.020317460317460317,
+      "entry_mix": {
+        "small": 0.38968253968253974,
+        "medium": 0.6041269841269841,
+        "large": 0.006190476190476191
+      },
+      "config": {
+        "features": "k6",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "id_test|0.5|cascade-aware": {
+      "reward_mean": 0.5247180503318061,
+      "reward_std": 0.01781998297371483,
+      "accuracy": 0.765873015873016,
+      "cost_vs_always_large": 0.41406165936676886,
+      "escalation_rate": 0.019047619047619046,
+      "entry_mix": {
+        "small": 0.5185714285714286,
+        "medium": 0.47523809523809524,
+        "large": 0.006190476190476191
+      },
+      "config": {
+        "features": "k6",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "id_test|0.5|wins_vs_router_alone": 18,
+    "ood|0.5|router-alone": {
+      "reward_mean": 0.5649689446201522,
+      "reward_std": 0.007285091188060895,
+      "accuracy": 0.7968,
+      "cost_vs_always_large": 0.3855147426586117,
+      "escalation_rate": 0.0,
+      "entry_mix": {
+        "small": 0.4196,
+        "medium": 0.5797999999999999,
+        "large": 0.0006000000000000001
+      },
+      "config": {
+        "features": "k6",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "ood|0.5|router+cascade": {
+      "reward_mean": 0.5436692335073489,
+      "reward_std": 0.002027853697711097,
+      "accuracy": 0.8427999999999999,
+      "cost_vs_always_large": 0.49742826851536603,
+      "escalation_rate": 0.03320000000000001,
+      "entry_mix": {
+        "small": 0.4196,
+        "medium": 0.5797999999999999,
+        "large": 0.0006000000000000001
+      },
+      "config": {
+        "features": "k6",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "ood|0.5|cascade-aware": {
+      "reward_mean": 0.5427804635653357,
+      "reward_std": 0.0030377223335347966,
+      "accuracy": 0.817,
+      "cost_vs_always_large": 0.45600307451200467,
+      "escalation_rate": 0.03810000000000001,
+      "entry_mix": {
+        "small": 0.5646,
+        "medium": 0.43479999999999996,
+        "large": 0.0006000000000000001
+      },
+      "config": {
+        "features": "k6",
+        "alpha": 2.0,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "ood|0.5|wins_vs_router_alone": 1,
+    "id_test|1.0|router-alone": {
+      "reward_mean": 0.3844063756035482,
+      "reward_std": 0.01362585692566653,
+      "accuracy": 0.5226984126984127,
+      "cost_vs_always_large": 0.11872330770424293,
+      "escalation_rate": 0.0,
+      "entry_mix": {
+        "small": 0.9455555555555554,
+        "medium": 0.054285714285714284,
+        "large": 0.00015873015873015873
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 5.0,
+        "epochs": 3
+      }
+    },
+    "id_test|1.0|router+cascade": {
+      "reward_mean": 0.4194729084840533,
+      "reward_std": 0.020485729811848694,
+      "accuracy": 0.5917460317460317,
+      "cost_vs_always_large": 0.14789597038166968,
+      "escalation_rate": 0.010952380952380953,
+      "entry_mix": {
+        "small": 0.9455555555555554,
+        "medium": 0.054285714285714284,
+        "large": 0.00015873015873015873
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 5.0,
+        "epochs": 3
+      }
+    },
+    "id_test|1.0|cascade-aware": {
+      "reward_mean": 0.42281323161175033,
+      "reward_std": 0.010686663272701106,
+      "accuracy": 0.586190476190476,
+      "cost_vs_always_large": 0.1402588846578769,
+      "escalation_rate": 0.010476190476190476,
+      "entry_mix": {
+        "small": 0.9623809523809523,
+        "medium": 0.03761904761904762,
+        "large": 0.0
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 5.0,
+        "epochs": 3
+      }
+    },
+    "id_test|1.0|wins_vs_router_alone": 20,
+    "ood|1.0|router-alone": {
+      "reward_mean": 0.41436133909795336,
+      "reward_std": 0.03286715328343697,
+      "accuracy": 0.5906,
+      "cost_vs_always_large": 0.14653472955301236,
+      "escalation_rate": 0.0,
+      "entry_mix": {
+        "small": 0.8961,
+        "medium": 0.10349999999999997,
+        "large": 0.0004
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 5.0,
+        "epochs": 3
+      }
+    },
+    "ood|1.0|router+cascade": {
+      "reward_mean": 0.22196504643205808,
+      "reward_std": 0.042100042299343415,
+      "accuracy": 0.7888000000000001,
+      "cost_vs_always_large": 0.47129844380988556,
+      "escalation_rate": 0.17140000000000005,
+      "entry_mix": {
+        "small": 0.8961,
+        "medium": 0.10349999999999997,
+        "large": 0.0004
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 5.0,
+        "epochs": 3
+      }
+    },
+    "ood|1.0|cascade-aware": {
+      "reward_mean": 0.21459107890385556,
+      "reward_std": 0.044260655227805396,
+      "accuracy": 0.7899999999999999,
+      "cost_vs_always_large": 0.47842732238006347,
+      "escalation_rate": 0.17760000000000004,
+      "entry_mix": {
+        "small": 0.9003,
+        "medium": 0.09860000000000001,
+        "large": 0.0010999999999999998
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 5.0,
+        "epochs": 3
+      }
+    },
+    "ood|1.0|wins_vs_router_alone": 0,
+    "id_test|2.0|router-alone": {
+      "reward_mean": 0.2846552904407737,
+      "reward_std": 0.002703069292236727,
+      "accuracy": 0.4928571428571429,
+      "cost_vs_always_large": 0.08937033942187803,
+      "escalation_rate": 0.0,
+      "entry_mix": {
+        "small": 0.9944444444444445,
+        "medium": 0.005396825396825397,
+        "large": 0.00015873015873015873
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "id_test|2.0|router+cascade": {
+      "reward_mean": 0.295328031548662,
+      "reward_std": 0.0030480018687999064,
+      "accuracy": 0.5625396825396825,
+      "cost_vs_always_large": 0.11470020880885486,
+      "escalation_rate": 0.009523809523809523,
+      "entry_mix": {
+        "small": 0.9944444444444445,
+        "medium": 0.005396825396825397,
+        "large": 0.00015873015873015873
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "id_test|2.0|cascade-aware": {
+      "reward_mean": 0.29422472771575114,
+      "reward_std": 0.008748615659451254,
+      "accuracy": 0.5634920634920635,
+      "cost_vs_always_large": 0.11558260848433184,
+      "escalation_rate": 0.009523809523809523,
+      "entry_mix": {
+        "small": 0.996031746031746,
+        "medium": 0.003650793650793651,
+        "large": 0.00031746031746031746
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "id_test|2.0|wins_vs_router_alone": 18,
+    "ood|2.0|router-alone": {
+      "reward_mean": 0.3458809558547232,
+      "reward_std": 0.012198596985543354,
+      "accuracy": 0.5311,
+      "cost_vs_always_large": 0.0770007624972269,
+      "escalation_rate": 0.0,
+      "entry_mix": {
+        "small": 0.9910999999999998,
+        "medium": 0.008400000000000001,
+        "large": 0.0005
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "ood|2.0|router+cascade": {
+      "reward_mean": -0.40356587092376933,
+      "reward_std": 0.013386720413193725,
+      "accuracy": 0.7864,
+      "cost_vs_always_large": 0.49470225823505565,
+      "escalation_rate": 0.22930000000000006,
+      "entry_mix": {
+        "small": 0.9910999999999998,
+        "medium": 0.008400000000000001,
+        "large": 0.0005
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "ood|2.0|cascade-aware": {
+      "reward_mean": -0.4055779812934615,
+      "reward_std": 0.008831102768171275,
+      "accuracy": 0.7858999999999999,
+      "cost_vs_always_large": 0.4953308850157604,
+      "escalation_rate": 0.23100000000000004,
+      "entry_mix": {
+        "small": 0.9953,
+        "medium": 0.004000000000000001,
+        "large": 0.0007
+      },
+      "config": {
+        "features": "k6+hand",
+        "alpha": 0.5,
+        "reg": 1.0,
+        "epochs": 1
+      }
+    },
+    "ood|2.0|wins_vs_router_alone": 0
+  }
+}

@@ -1,0 +1,17 @@
+# core
+numpy
+pandas
+matplotlib
+scikit-learn
+
+# features: sentence embeddings (all-MiniLM-L6-v2)
+sentence-transformers
+torch
+
+# building the dataset and calling Groq (only needed to rebuild the outcome table
+# or to run the live demo; every analysis script runs offline without these)
+datasets
+openai
+
+# live demo
+streamlit

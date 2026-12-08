@@ -1,0 +1,294 @@
+{
+  "usable_queries": 1544,
+  "per_tier": {
+    "small": {
+      "n": 1544,
+      "wrong": 756,
+      "ran_out": 5,
+      "ran_out_wrong": 5,
+      "unparse": 141,
+      "unparse_wrong": 141,
+      "either": 141,
+      "either_wrong": 141
+    },
+    "medium": {
+      "n": 1544,
+      "wrong": 251,
+      "ran_out": 82,
+      "ran_out_wrong": 82,
+      "unparse": 83,
+      "unparse_wrong": 83,
+      "either": 83,
+      "either_wrong": 83
+    },
+    "large": {
+      "n": 1544,
+      "wrong": 167,
+      "ran_out": 5,
+      "ran_out_wrong": 5,
+      "unparse": 5,
+      "unparse_wrong": 5,
+      "either": 5,
+      "either_wrong": 5
+    }
+  },
+  "per_source_tier": {
+    "arc_challenge|large": {
+      "n": 200,
+      "wrong": 6,
+      "ran_out": 0,
+      "ran_out_wrong": 0,
+      "unparse": 0,
+      "unparse_wrong": 0,
+      "either": 0,
+      "either_wrong": 0
+    },
+    "arc_challenge|medium": {
+      "n": 200,
+      "wrong": 8,
+      "ran_out": 0,
+      "ran_out_wrong": 0,
+      "unparse": 0,
+      "unparse_wrong": 0,
+      "either": 0,
+      "either_wrong": 0
+    },
+    "arc_challenge|small": {
+      "n": 200,
+      "wrong": 61,
+      "ran_out": 1,
+      "ran_out_wrong": 1,
+      "unparse": 27,
+      "unparse_wrong": 27,
+      "either": 27,
+      "either_wrong": 27
+    },
+    "arc_easy|large": {
+      "n": 200,
+      "wrong": 1,
+      "ran_out": 0,
+      "ran_out_wrong": 0,
+      "unparse": 0,
+      "unparse_wrong": 0,
+      "either": 0,
+      "either_wrong": 0
+    },
+    "arc_easy|medium": {
+      "n": 200,
+      "wrong": 4,
+      "ran_out": 0,
+      "ran_out_wrong": 0,
+      "unparse": 0,
+      "unparse_wrong": 0,
+      "either": 0,
+      "either_wrong": 0
+    },
+    "arc_easy|small": {
+      "n": 200,
+      "wrong": 48,
+      "ran_out": 0,
+      "ran_out_wrong": 0,
+      "unparse": 28,
+      "unparse_wrong": 28,
+      "either": 28,
+      "either_wrong": 28
+    },
+    "gsm8k|large": {
+      "n": 297,
+      "wrong": 7,
+      "ran_out": 0,
+      "ran_out_wrong": 0,
+      "unparse": 0,
+      "unparse_wrong": 0,
+      "either": 0,
+      "either_wrong": 0
+    },
+    "gsm8k|medium": {
+      "n": 297,
+      "wrong": 13,
+      "ran_out": 6,
+      "ran_out_wrong": 6,
+      "unparse": 6,
+      "unparse_wrong": 6,
+      "either": 6,
+      "either_wrong": 6
+    },
+    "gsm8k|small": {
+      "n": 297,
+      "wrong": 132,
+      "ran_out": 2,
+      "ran_out_wrong": 2,
+      "unparse": 22,
+      "unparse_wrong": 22,
+      "either": 22,
+      "either_wrong": 22
+    },
+    "humaneval|large": {
+      "n": 100,
+      "wrong": 1,
+      "ran_out": 1,
+      "ran_out_wrong": 1,
+      "unparse": 1,
+      "unparse_wrong": 1,
+      "either": 1,
+      "either_wrong": 1
+    },
+    "humaneval|medium": {
+      "n": 100,
+      "wrong": 3,
+      "ran_out": 1,
+      "ran_out_wrong": 1,
+      "unparse": 1,
+      "unparse_wrong": 1,
+      "either": 1,
+      "either_wrong": 1
+    },
+    "humaneval|small": {
+      "n": 100,
+      "wrong": 75,
+      "ran_out": 2,
+      "ran_out_wrong": 2,
+      "unparse": 2,
+      "unparse_wrong": 2,
+      "either": 2,
+      "either_wrong": 2
+    },
+    "mbpp|large": {
+      "n": 150,
+      "wrong": 7,
+      "ran_out": 2,
+      "ran_out_wrong": 2,
+      "unparse": 2,
+      "unparse_wrong": 2,
+      "either": 2,
+      "either_wrong": 2
+    },
+    "mbpp|medium": {
+      "n": 150,
+      "wrong": 15,
+      "ran_out": 11,
+      "ran_out_wrong": 11,
+      "unparse": 11,
+      "unparse_wrong": 11,
+      "either": 11,
+      "either_wrong": 11
+    },
+    "mbpp|small": {
+      "n": 150,
+      "wrong": 110,
+      "ran_out": 0,
+      "ran_out_wrong": 0,
+      "unparse": 1,
+      "unparse_wrong": 1,
+      "either": 1,
+      "either_wrong": 1
+    },
+    "mmlu|large": {
+      "n": 297,
+      "wrong": 30,
+      "ran_out": 1,
+      "ran_out_wrong": 1,
+      "unparse": 1,
+      "unparse_wrong": 1,
+      "either": 1,
+      "either_wrong": 1
+    },
+    "mmlu|medium": {
+      "n": 297,
+      "wrong": 49,
+      "ran_out": 11,
+      "ran_out_wrong": 11,
+      "unparse": 11,
+      "unparse_wrong": 11,
+      "either": 11,
+      "either_wrong": 11
+    },
+    "mmlu|small": {
+      "n": 297,
+      "wrong": 141,
+      "ran_out": 0,
+      "ran_out_wrong": 0,
+      "unparse": 43,
+      "unparse_wrong": 43,
+      "either": 43,
+      "either_wrong": 43
+    },
+    "nq_open|large": {
+      "n": 150,
+      "wrong": 90,
+      "ran_out": 0,
+      "ran_out_wrong": 0,
+      "unparse": 0,
+      "unparse_wrong": 0,
+      "either": 0,
+      "either_wrong": 0
+    },
+    "nq_open|medium": {
+      "n": 150,
+      "wrong": 110,
+      "ran_out": 32,
+      "ran_out_wrong": 32,
+      "unparse": 32,
+      "unparse_wrong": 32,
+      "either": 32,
+      "either_wrong": 32
+    },
+    "nq_open|small": {
+      "n": 150,
+      "wrong": 124,
+      "ran_out": 0,
+      "ran_out_wrong": 0,
+      "unparse": 8,
+      "unparse_wrong": 8,
+      "either": 8,
+      "either_wrong": 8
+    },
+    "triviaqa|large": {
+      "n": 150,
+      "wrong": 25,
+      "ran_out": 1,
+      "ran_out_wrong": 1,
+      "unparse": 1,
+      "unparse_wrong": 1,
+      "either": 1,
+      "either_wrong": 1
+    },
+    "triviaqa|medium": {
+      "n": 150,
+      "wrong": 49,
+      "ran_out": 21,
+      "ran_out_wrong": 21,
+      "unparse": 22,
+      "unparse_wrong": 22,
+      "either": 22,
+      "either_wrong": 22
+    },
+    "triviaqa|small": {
+      "n": 150,
+      "wrong": 65,
+      "ran_out": 0,
+      "ran_out_wrong": 0,
+      "unparse": 10,
+      "unparse_wrong": 10,
+      "either": 10,
+      "either_wrong": 10
+    }
+  },
+  "unparseable_reasons": {
+    "small": {
+      "no Answer: line": 103,
+      "no A-E letter after Answer:": 35,
+      "no code block": 3
+    },
+    "medium": {
+      "empty reply": 80,
+      "no Answer: line": 2,
+      "no code block": 1
+    },
+    "large": {
+      "empty reply": 4,
+      "no code block": 1
+    }
+  },
+  "disagreements": []
+}

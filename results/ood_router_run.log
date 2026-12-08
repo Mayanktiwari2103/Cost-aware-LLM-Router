@@ -1,0 +1,71 @@
+lambda=0    chosen {'features': 'task', 'alpha': 2.0, 'reg': 5.0, 'epochs': 3}  gate tau=0.0 (0 = no gate)
+            train-only check: LOSO 0.853 (rule 0.692)   ID-val 0.872 (rule 0.701)
+            id_test 0.861+/-0.006   ood 0.918+/-0.010   sent to fallback: id_test 0%, ood 0%
+lambda=0.1  chosen {'features': 'task', 'alpha': 2.0, 'reg': 5.0, 'epochs': 3}  gate tau=0.0 (0 = no gate)
+            train-only check: LOSO 0.726 (rule 0.651)   ID-val 0.784 (rule 0.664)
+            id_test 0.762+/-0.005   ood 0.809+/-0.003   sent to fallback: id_test 0%, ood 0%
+lambda=0.5  chosen {'features': 'task', 'alpha': 2.0, 'reg': 1.0, 'epochs': 1}  gate tau=0.4 (0 = no gate)
+            train-only check: LOSO 0.492 (rule 0.490)   ID-val 0.547 (rule 0.518)
+            id_test 0.511+/-0.011   ood 0.540+/-0.010   sent to fallback: id_test 34%, ood 43%
+lambda=1    chosen {'features': 'task', 'alpha': 0.5, 'reg': 1.0, 'epochs': 3}  gate tau=0.0 (0 = no gate)
+            train-only check: LOSO 0.353 (rule 0.289)   ID-val 0.433 (rule 0.334)
+            id_test 0.388+/-0.009   ood 0.442+/-0.002   sent to fallback: id_test 0%, ood 0%
+lambda=2    chosen {'features': 'task', 'alpha': 2.0, 'reg': 5.0, 'epochs': 1}  gate tau=0.0 (0 = no gate)
+            train-only check: LOSO 0.251 (rule -0.114)   ID-val 0.343 (rule -0.032)
+            id_test 0.287+/-0.000   ood 0.356+/-0.000   sent to fallback: id_test 0%, ood 0%
+lambda=5    chosen {'features': 'task', 'alpha': 0.5, 'reg': 1.0, 'epochs': 1}  gate tau=0.0 (0 = no gate)
+            train-only check: LOSO -0.067 (rule -1.321)   ID-val 0.061 (rule -1.132)
+            id_test -0.020+/-0.000   ood 0.098+/-0.000   sent to fallback: id_test 0%, ood 0%
+
+=== id_test, lambda=0.5 ===
+policy                  acc  cost vs large         reward   mix s/m/l
+always-small          0.492             9%          0.441   100/0/0
+always-medium         0.822            70%          0.415   0/100/0
+always-large          0.863           100%          0.281   0/0/100
+rule                  0.708            36%          0.501   58/39/2
+supervised            0.708            39%          0.482   55/43/2
+oracle                0.883            27%          0.723   61/34/5
+old LinUCB (step 6)   0.739            41%    0.501+/-0.007   39/60/1
+new router (step 9)   0.727            37%    0.511+/-0.011   51/46/3
+
+=== ood, lambda=0.5 ===
+policy                  acc  cost vs large         reward   mix s/m/l
+always-small          0.528             7%          0.485   100/0/0
+always-medium         0.856            67%          0.456   0/100/0
+always-large          0.924           100%          0.323   0/0/100
+rule                  0.740            32%          0.545   65/35/0
+supervised            0.734            32%          0.542   68/31/1
+oracle                0.928            27%          0.768   60/35/5
+old LinUCB (step 6)   0.797            39%    0.565+/-0.007   42/58/0
+new router (step 9)   0.733            32%    0.540+/-0.010   60/39/1
+
+reward per source, lambda=0.5:
+  id_test                       arc_easy          gsm8k      humaneval           mmlu        nq_open
+           always-small            0.696          0.497         -0.022          0.485          0.207
+           always-medium           0.836          0.588          0.302          0.384         -0.350
+           rule                    0.701          0.579          0.302          0.502          0.207
+           oracle                  0.939          0.786          0.442          0.781          0.383
+           new router              0.743          0.580          0.293          0.516          0.200
+  ood                      arc_challenge           mbpp       triviaqa
+           always-small            0.668          0.173          0.553
+           always-medium           0.760          0.351          0.155
+           rule                    0.683          0.351          0.555
+           oracle                  0.901          0.586          0.773
+           new router              0.707          0.305          0.553
+
+lambda sweep, reward (higher is better):
+  split    lambda     new router  old LinUCB  best single    rule  oracle
+  id_test     0.0    0.861+/-0.006       0.861        0.863   0.708   0.905
+  id_test     0.1    0.762+/-0.005       0.758        0.747   0.666   0.866
+  id_test     0.5    0.511+/-0.011       0.501        0.441   0.501   0.723
+  id_test     1.0    0.388+/-0.009       0.385        0.390   0.294   0.578
+  id_test     2.0    0.287+/-0.000       0.285        0.287  -0.121   0.367
+  id_test     5.0   -0.020+/-0.000      -0.020       -0.020  -1.364  -0.008
+  ood         0.0    0.918+/-0.010       0.922        0.924   0.740   0.950
+  ood         0.1    0.809+/-0.003       0.820        0.804   0.701   0.911
+  ood         0.5    0.540+/-0.010       0.565        0.485   0.545   0.768
+  ood         1.0    0.442+/-0.002       0.411        0.442   0.350   0.632
+  ood         2.0    0.356+/-0.000       0.346        0.356  -0.041   0.443
+  ood         5.0    0.098+/-0.000       0.098        0.098  -1.212   0.112
+
+saved results/ood_router_results.json and results/ood_router.png (162 s)

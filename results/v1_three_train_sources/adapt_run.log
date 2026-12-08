@@ -1,0 +1,31 @@
+OOD stream: 500 queries, 20 random orders, lambda=0.5, settings {'features': 'k8+hand', 'alpha': 2.0, 'reg': 1.0, 'epochs': 3}
+
+average reward over the whole OOD stream (higher is better):
+  frozen         0.470 +/- 0.052   accuracy 0.798   mix s/m/l 38/35/27
+  adaptive       0.479 +/- 0.021   accuracy 0.784   mix s/m/l 37/43/20
+  scratch        0.479 +/- 0.021   accuracy 0.753   mix s/m/l 43/35/22
+  always-small   0.485 +/- 0.000
+  always-medium  0.456 +/- 0.000
+  always-large   0.323 +/- 0.000
+  rule           0.545 +/- 0.000
+  oracle         0.768 +/- 0.000
+
+average reward per block of 100 OOD queries (does it improve over time?):
+         queries     1-100   101-200   201-300   301-400   401-500
+          frozen     0.463     0.477     0.487     0.471     0.452
+        adaptive     0.464     0.470     0.495     0.480     0.487
+         scratch     0.445     0.471     0.495     0.505     0.478
+   always-medium     0.454     0.440     0.468     0.491     0.425
+            rule     0.552     0.529     0.553     0.556     0.534
+          oracle     0.771     0.772     0.774     0.773     0.751
+
+lambda sweep, whole-stream reward:
+  lambda   frozen  adaptive  scratch  best single    rule  oracle
+     0.0    0.920     0.914    0.902        0.924   0.740   0.950
+     0.1    0.791     0.785    0.770        0.804   0.701   0.911
+     0.5    0.470     0.479    0.479        0.485   0.545   0.768
+     1.0    0.328     0.412    0.358        0.442   0.350   0.632
+     2.0    0.262     0.331    0.261        0.356  -0.041   0.443
+     5.0    0.098     0.098    0.068        0.098  -1.212   0.112
+
+saved results/adaptation.png and results/adaptation_results.json

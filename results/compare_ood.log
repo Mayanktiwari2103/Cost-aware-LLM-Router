@@ -1,0 +1,20 @@
+OOD reward at lambda 0.5 (higher is better)   [accuracy, cost as % of always-large]
+  rule                         0.545          [0.74, 32%]
+  always-small                 0.485          [0.53, 7%]
+  always-medium                0.456          [0.86, 67%]
+  oracle                       0.768          [0.93, 27%]
+  plain LinUCB, far-OOD (3 train sources)        0.470+/-0.052  [0.80, 55%]
+  safe router, far-OOD (3 train sources)         0.546+/-0.010  [0.77, 37%]
+  plain LinUCB, near-OOD (5 train sources)       0.565+/-0.007  [0.80, 39%]
+  safe router, near-OOD (5 train sources)        0.540+/-0.010  [0.73, 32%]
+
+OOD reward across lambda:
+  lambda         rule  best single plain/far-OOD safe /far-OOD plain/near-OOD safe /near-OOD
+     0.0        0.740        0.924        0.920        0.912        0.922        0.918
+     0.1        0.701        0.804        0.791        0.791        0.820        0.809
+     0.5        0.545        0.485        0.470        0.546        0.565        0.540
+     1.0        0.350        0.442        0.328        0.442        0.411        0.442
+     2.0       -0.041        0.356        0.262        0.356        0.346        0.356
+     5.0       -1.212        0.098        0.098        0.098        0.098        0.098
+
+saved results/far_vs_near_ood.png

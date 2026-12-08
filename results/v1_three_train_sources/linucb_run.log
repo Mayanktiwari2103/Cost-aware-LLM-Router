@@ -1,0 +1,53 @@
+LinUCB: 554 train queries, tuning 96 settings x 5 seeds per lambda, then 20 seeds, lambdas [0, 0.1, 0.5, 1, 2, 5]
+
+lambda=0    chosen {'features': 'k4', 'alpha': 1.0, 'reg': 1.0, 'epochs': 3}  (validation 0.953 vs best single tier 0.953)
+            id_test reward 0.939+/-0.005   ood reward 0.920+/-0.013   0.003 ms/decision
+lambda=0.1  chosen {'features': 'k8+hand', 'alpha': 2.0, 'reg': 5.0, 'epochs': 3}  (validation 0.871 vs best single tier 0.853)
+            id_test reward 0.850+/-0.009   ood reward 0.791+/-0.017   0.004 ms/decision
+lambda=0.5  chosen {'features': 'k8+hand', 'alpha': 2.0, 'reg': 1.0, 'epochs': 3}  (validation 0.600 vs best single tier 0.590)
+            id_test reward 0.592+/-0.020   ood reward 0.470+/-0.052   0.004 ms/decision
+lambda=1    chosen {'features': 'k6+hand', 'alpha': 1.0, 'reg': 1.0, 'epochs': 3}  (validation 0.467 vs best single tier 0.466)
+            id_test reward 0.498+/-0.009   ood reward 0.328+/-0.144   0.003 ms/decision
+lambda=2    chosen {'features': 'k8+hand', 'alpha': 0.5, 'reg': 5.0, 'epochs': 3}  (validation 0.370 vs best single tier 0.367)
+            id_test reward 0.394+/-0.003   ood reward 0.262+/-0.118   0.004 ms/decision
+lambda=5    chosen {'features': 'k4', 'alpha': 0.5, 'reg': 1.0, 'epochs': 1}  (validation 0.068 vs best single tier 0.068)
+            id_test reward 0.100+/-0.000   ood reward 0.098+/-0.000   0.003 ms/decision
+
+=== id_test, lambda=0.5 ===
+policy                   acc   cost vs large          reward  regret   mix s/m/l
+always-small           0.592             10%           0.543   0.279   100/0/0
+always-medium          0.904             67%           0.573   0.249   0/100/0
+always-large           0.942            100%           0.445   0.377   0/0/100
+random                 0.818             60%           0.518   0.304   30/32/39
+rule                   0.767             37%           0.581   0.241   58/39/3
+supervised             0.817             48%           0.577   0.245   44/53/3
+oracle                 0.963             28%           0.822   0.000   63/32/5
+LinUCB           0.839+/-0.033       50%+/-5%     0.592+/-0.020   0.230   30/59/11
+
+=== ood, lambda=0.5 ===
+policy                   acc   cost vs large          reward  regret   mix s/m/l
+always-small           0.528              7%           0.485   0.283   100/0/0
+always-medium          0.856             67%           0.456   0.312   0/100/0
+always-large           0.924            100%           0.323   0.445   0/0/100
+random                 0.776             58%           0.426   0.342   31/31/38
+rule                   0.740             32%           0.545   0.223   65/35/0
+supervised             0.720             40%           0.480   0.288   69/15/16
+oracle                 0.928             27%           0.768   0.000   60/35/5
+LinUCB           0.798+/-0.060       55%+/-18%     0.470+/-0.052   0.298   38/35/27
+
+lambda sweep, reward (higher is better):
+  split    lambda         LinUCB  best single    rule  supervised  oracle
+  id_test     0.0    0.939+/-0.005        0.942   0.767       0.938   0.971
+  id_test     0.1    0.850+/-0.009        0.842   0.729       0.852   0.939
+  id_test     0.5    0.592+/-0.020        0.573   0.581       0.577   0.822
+  id_test     1.0    0.498+/-0.009        0.493   0.395       0.481   0.690
+  id_test     2.0    0.394+/-0.003        0.395   0.023       0.395   0.487
+  id_test     5.0    0.100+/-0.000        0.100  -1.093       0.100   0.116
+  ood         0.0    0.920+/-0.013        0.924   0.740       0.918   0.950
+  ood         0.1    0.791+/-0.017        0.804   0.701       0.773   0.911
+  ood         0.5    0.470+/-0.052        0.485   0.545       0.480   0.768
+  ood         1.0    0.328+/-0.144        0.442   0.350       0.431   0.632
+  ood         2.0    0.262+/-0.118        0.356  -0.041       0.356   0.443
+  ood         5.0    0.098+/-0.000        0.098  -1.212       0.098   0.112
+
+saved results/linucb_results.json, results/learning_curve.png, results/cost_quality.png (49 s total)
